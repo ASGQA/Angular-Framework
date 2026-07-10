@@ -1,0 +1,34 @@
+{
+  "hash": "f42a85e2",
+  "configHash": "9df3656c",
+  "lockfileHash": "2a6b9762",
+  "browserHash": "a5cd3e71",
+  "optimized": {
+    "@angular/core": {
+      "src": "../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "4429dcb4",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "03f823a2",
+      "needsInterop": false
+    },
+    "@angular/router": {
+      "src": "../../../../../../node_modules/@angular/router/fesm2022/router.mjs",
+      "file": "@angular_router.js",
+      "fileHash": "1af6addd",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-DDUVHOHB": {
+      "file": "chunk-DDUVHOHB.js"
+    },
+    "chunk-DWICV4V4": {
+      "file": "chunk-DWICV4V4.js"
+    }
+  }
+}
